@@ -4,7 +4,7 @@
 </head>
 <body>
 
-<h1>Module 3: Types of Bias</h1>
+<h1>Types of Bias</h1>
 
 <p>Here are the main types of bias we covered in Module 3:</p>
 
