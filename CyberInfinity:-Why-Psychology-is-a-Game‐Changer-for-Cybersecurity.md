@@ -18,7 +18,7 @@ This is where theory of mind comes in—our ability to guess what others are thi
 ## Emotions: The X-Factor in Cyber Defense
 Let’s get real: emotions drive everything. Fear, stress, curiosity—they’re all levers **attackers** pull. Ever clicked a sketchy link because it promised “urgent news”? That’s emotional arousal at work, short-circuiting your rational brain. Psychology teaches us that high-stress environments make even smart people do dumb things. A cybersecurity pro who gets this can craft alerts or **phishing** tests that calm users down instead of freaking them out, keeping their heads in the game.
 
-On the flip side, your own emotions matter too. Burnout’s a real thing in this field—constant vigilance takes a toll. Understanding self-regulation (a psych gem) helps you manage stress, stay sharp, and avoid sloppy mistakes. It’s not just about protecting systems; it’s about protecting yourself.
+On the flip side, your own emotions matter too. Burnout’s a real thing in this field—constant vigilance can take a toll. Understanding self-regulation (a psych gem) helps you manage stress, stay sharp, and avoid sloppy mistakes. It’s not just about protecting systems; it’s about protecting yourself.
 
 ## Tying It All Together
 So, why should a cybersecurity pro care about psychology? Because it’s the glue between the tech and the humans who use it—or abuse it. Whether you’re thwarting a **spear-phishing **campaign by tapping into conformity biases, designing user-friendly defenses with cognitive ease in mind, or outsmarting a hacker by decoding their intrinsic motives, psychology gives you an edge. It’s not about replacing your tech skills; it’s about supercharging them with a deeper understanding of behavior.
